@@ -6,7 +6,7 @@ Ahora, al tenerlo instalado, las credenciales genéricas son:
 **Usuario**: postgres
 **Contraseña**: pan
 
-Y se conecta a una base de datos específica con una tabla en específico.
+Y se conecta a una base de datos específica llamada pruebas con una tabla llamada "tickets" y otra llamada "usuarios".
 Para crear la estructura, el código es el siguiente:
 
 
@@ -47,7 +47,22 @@ TABLESPACE pg_default;
 ALTER TABLE IF EXISTS public.tickets
     OWNER to postgres;
 
+-- Table: public.usuarios
 
+-- DROP TABLE IF EXISTS public.usuarios;
+
+CREATE TABLE IF NOT EXISTS public.usuarios
+(
+    prueba1 character varying(50) COLLATE pg_catalog."default" NOT NULL,
+    usuario character varying(50) COLLATE pg_catalog."default" NOT NULL,
+    contra character varying(50) COLLATE pg_catalog."default" NOT NULL,
+    CONSTRAINT usuarios_pkey PRIMARY KEY (usuario)
+)
+
+TABLESPACE pg_default;
+
+ALTER TABLE IF EXISTS public.usuarios
+    OWNER to postgres;
 
 
 
