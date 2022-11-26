@@ -48,4 +48,10 @@ ALTER TABLE IF EXISTS public.tickets
     OWNER to postgres;
 
 
+
+
+
+
+
+
 No sé cómo explicarlo mejor, así que aquí está.
